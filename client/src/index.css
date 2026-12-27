@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap");
+@import "tailwindcss";
+body{font-family:"Bricolage Grotesque",system-ui,sans-serif;background:#f6f5fb;color:#241b3a}
+@layer components{
+.wrap{@apply mx-auto max-w-5xl px-4 py-8}
+.box{@apply rounded-xl bg-white border border-violet-100 p-5}
+.form{@apply mx-auto mt-10 max-w-sm grid gap-3 rounded-xl bg-white border border-violet-100 p-6}
+.input{@apply w-full rounded-lg border border-violet-200 bg-white px-3 py-2}
+.btn{@apply rounded-lg bg-amber-400 px-4 py-2 font-semibold text-[#241b3a] hover:bg-amber-300 disabled:opacity-50 cursor-pointer text-center}
+.h{@apply text-2xl font-extrabold}
+.row{@apply flex flex-wrap items-center justify-between gap-3}
+}
